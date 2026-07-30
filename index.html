@@ -2,236 +2,578 @@
 <html lang="en">
 <head>
 <meta charset="UTF-8">
-<title>Gamya Anusha - SAP Security & GRC Consultant - Resume</title>
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Gamya Anusha — SAP Security &amp; GRC Consultant</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@500;600;700&family=Manrope:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;500;600&display=swap" rel="stylesheet">
 <style>
   :root{
-    --text:#1a1a1a;
-    --muted:#444;
-    --accent:#0b3d91;
-    --line:#cccccc;
+    --obsidian:#0a0d12;
+    --graphite:#131a22;
+    --graphite-2:#1a232d;
+    --hairline: rgba(201,169,98,0.16);
+    --gold:#c9a962;
+    --gold-bright:#e9cf8f;
+    --ivory:#ece7db;
+    --slate:#8892a0;
+    --emerald:#3f9c78;
+    --emerald-dim: rgba(63,156,120,0.16);
+    --radius: 14px;
+    --maxw: 520px;
   }
-  * { box-sizing: border-box; }
-  body{
-    font-family: Arial, Calibri, "Segoe UI", sans-serif;
-    color: var(--text);
-    max-width: 800px;
-    margin: 0 auto;
-    padding: 40px 50px;
-    line-height: 1.5;
-    background: #fff;
-  }
-  h1{
-    font-size: 24px;
-    margin: 0 0 2px 0;
-    letter-spacing: 0.5px;
-  }
-  .title{
-    font-size: 15px;
-    color: var(--muted);
-    margin: 0 0 10px 0;
-    font-weight: 600;
-  }
-  .contact{
-    font-size: 13px;
-    color: var(--muted);
-    margin-bottom: 20px;
-  }
-  .contact span{ margin-right: 14px; }
-  h2{
-    font-size: 14px;
-    text-transform: uppercase;
-    letter-spacing: 1px;
-    color: var(--accent);
-    border-bottom: 1.5px solid var(--line);
-    padding-bottom: 4px;
-    margin-top: 26px;
-    margin-bottom: 10px;
-  }
-  p{ margin: 6px 0 14px 0; font-size: 14px; }
-  ul{
-    margin: 0 0 10px 0;
-    padding-left: 20px;
-  }
-  li{ font-size: 13.5px; margin-bottom: 4px; }
-  .job{ margin-bottom: 18px; }
-  .job-header{
-    display: flex;
-    justify-content: space-between;
-    font-size: 14px;
-    font-weight: bold;
-  }
-  .job-sub{
-    font-size: 13px;
-    font-style: italic;
-    color: var(--muted);
-    margin-bottom: 6px;
-  }
-  .skills-list{
-    columns: 1;
-    font-size: 13.5px;
-  }
-  .skills-list li{ margin-bottom: 3px; }
-  .edu p{ font-size: 13.5px; margin: 2px 0; }
 
+  *{ box-sizing:border-box; }
+  html{ scroll-behavior:smooth; }
+
+  body{
+    margin:0;
+    background:
+      radial-gradient(circle at 50% -10%, rgba(201,169,98,0.10), transparent 45%),
+      radial-gradient(circle at 90% 10%, rgba(63,156,120,0.06), transparent 40%),
+      var(--obsidian);
+    color: var(--ivory);
+    font-family:'Manrope', sans-serif;
+    -webkit-font-smoothing: antialiased;
+    padding: 28px 16px 100px;
+    line-height: 1.55;
+  }
+
+  .wrap{ max-width: var(--maxw); margin: 0 auto; }
+
+  /* ---------- Eyebrow ---------- */
+  .file-tag{
+    font-family:'JetBrains Mono', monospace;
+    font-size: 11px;
+    letter-spacing: 0.14em;
+    color: var(--slate);
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    margin-bottom: 14px;
+    padding: 0 2px;
+  }
+  .file-tag .dot{
+    width:6px; height:6px; border-radius:50%;
+    background: var(--emerald);
+    display:inline-block;
+    margin-right:6px;
+    box-shadow: 0 0 6px var(--emerald);
+  }
+
+  /* ---------- Badge / Hero ---------- */
+  .badge{
+    position: relative;
+    background: linear-gradient(155deg, var(--graphite-2), var(--graphite) 60%);
+    border: 1px solid var(--hairline);
+    border-radius: 18px;
+    padding: 26px 24px 22px;
+    overflow: hidden;
+    box-shadow: 0 30px 60px -25px rgba(0,0,0,0.7), inset 0 1px 0 rgba(255,255,255,0.03);
+  }
+  .badge::before{
+    content:"";
+    position:absolute; inset:0;
+    background: repeating-linear-gradient(115deg, rgba(255,255,255,0.015) 0 2px, transparent 2px 5px);
+    pointer-events:none;
+  }
+  .badge::after{
+    content:"";
+    position:absolute;
+    top:0; left:-40%;
+    width: 40%; height: 100%;
+    background: linear-gradient(100deg, transparent, rgba(233,207,143,0.16), transparent);
+    transform: skewX(-18deg);
+    animation: scan 3.2s ease-in-out 0.3s 1;
+  }
+  @keyframes scan{
+    0%{ left:-40%; }
+    100%{ left: 120%; }
+  }
+
+  .badge-top{
+    display:flex;
+    justify-content:space-between;
+    align-items:flex-start;
+    margin-bottom: 18px;
+  }
+  .chip{ width:38px; height:28px; border-radius:5px;
+    background: linear-gradient(135deg, var(--gold-bright), var(--gold) 55%, #9c7f3f);
+    position:relative;
+    box-shadow: 0 2px 6px rgba(0,0,0,0.4);
+  }
+  .chip::before, .chip::after{
+    content:""; position:absolute; background: rgba(10,13,18,0.35);
+  }
+  .chip::before{ top:50%; left:4px; right:4px; height:1.5px; transform:translateY(-50%); }
+  .chip::after{ left:50%; top:4px; bottom:4px; width:1.5px; transform:translateX(-50%); }
+
+  .id-code{
+    font-family:'JetBrains Mono', monospace;
+    font-size: 10.5px;
+    letter-spacing: 0.08em;
+    color: var(--slate);
+    text-align:right;
+  }
+  .id-code strong{ color: var(--gold-bright); display:block; font-size:11px; }
+
+  .badge-name{
+    font-family:'Cinzel', serif;
+    font-weight: 600;
+    font-size: clamp(26px, 7vw, 32px);
+    letter-spacing: 0.03em;
+    color: var(--ivory);
+    margin: 0 0 4px;
+  }
+  .badge-title{
+    font-size: 13.5px;
+    font-weight: 700;
+    color: var(--gold-bright);
+    text-transform: uppercase;
+    letter-spacing: 0.09em;
+    margin-bottom: 16px;
+  }
+
+  .clearance{ margin-bottom: 18px; }
+  .clearance-label{
+    display:flex; justify-content:space-between;
+    font-family:'JetBrains Mono', monospace;
+    font-size: 10.5px;
+    letter-spacing: 0.06em;
+    color: var(--slate);
+    margin-bottom: 6px;
+    text-transform: uppercase;
+  }
+  .clearance-label span:last-child{ color: var(--emerald); }
+  .meter{
+    height: 6px; border-radius: 4px;
+    background: rgba(255,255,255,0.06);
+    overflow:hidden;
+    border: 1px solid rgba(255,255,255,0.05);
+  }
+  .meter-fill{
+    height:100%; width:0%;
+    border-radius: 4px;
+    background: linear-gradient(90deg, var(--gold), var(--gold-bright));
+    animation: fill 1.4s cubic-bezier(.2,.8,.2,1) 0.6s forwards;
+  }
+  @keyframes fill{ to{ width: 96%; } }
+
+  .contact-row{
+    display:flex; flex-direction:column; gap:8px;
+    border-top: 1px dashed var(--hairline);
+    padding-top: 14px;
+    font-size: 12.5px;
+  }
+  .contact-row a{ color: var(--ivory); text-decoration:none; }
+  .contact-row div{ display:flex; align-items:center; gap:9px; color: var(--slate); }
+  .contact-row svg{ flex-shrink:0; }
+
+  .stamp{
+    position:absolute; top: 20px; right: -34px;
+    background: var(--emerald-dim);
+    color: var(--emerald);
+    border: 1px solid rgba(63,156,120,0.45);
+    font-family:'JetBrains Mono', monospace;
+    font-size: 9px;
+    letter-spacing: 0.14em;
+    padding: 4px 38px;
+    transform: rotate(28deg);
+    text-transform: uppercase;
+  }
+
+  /* ---------- Download FAB ---------- */
   #downloadBtn{
     position: fixed;
-    top: 20px;
-    right: 30px;
-    background: var(--accent);
-    color: #fff;
+    bottom: 22px; right: 18px;
+    width: 52px; height:52px;
+    border-radius: 50%;
+    background: linear-gradient(135deg, var(--gold-bright), var(--gold));
     border: none;
-    padding: 10px 18px;
-    font-size: 14px;
-    border-radius: 6px;
-    cursor: pointer;
-    box-shadow: 0 2px 6px rgba(0,0,0,0.2);
+    color: var(--obsidian);
+    display:flex; align-items:center; justify-content:center;
+    cursor:pointer;
+    box-shadow: 0 12px 24px -8px rgba(201,169,98,0.5);
+    z-index: 40;
   }
-  #downloadBtn:hover{ background:#082c6b; }
+  #downloadBtn:hover{ filter: brightness(1.05); }
+  #downloadBtn:focus-visible, a:focus-visible, .job-head:focus-visible{
+    outline: 2px solid var(--gold-bright);
+    outline-offset: 3px;
+  }
+
+  /* ---------- Section headers ---------- */
+  h2{
+    font-family:'JetBrains Mono', monospace;
+    font-size: 11.5px;
+    letter-spacing: 0.16em;
+    text-transform: uppercase;
+    color: var(--gold-bright);
+    margin: 40px 0 14px;
+    display:flex; align-items:center; gap:10px;
+  }
+  h2::after{
+    content:""; flex:1; height:1px;
+    background: linear-gradient(90deg, var(--hairline), transparent);
+  }
+  h2 .idx{ color: var(--slate); }
+
+  .card{
+    background: var(--graphite);
+    border: 1px solid var(--hairline);
+    border-radius: var(--radius);
+    padding: 18px 18px 16px;
+  }
+
+  .summary p{ margin:0; font-size:14px; color:#cfd0c9; }
+
+  /* ---------- Skills / Authorization matrix ---------- */
+  .matrix{ display:flex; flex-wrap:wrap; gap:8px; }
+  .tag{
+    font-size: 12px;
+    color: var(--ivory);
+    background: var(--graphite-2);
+    border: 1px solid var(--hairline);
+    border-radius: 7px;
+    padding: 7px 10px;
+    display:flex; align-items:center; gap:7px;
+  }
+  .tag .code{
+    font-family:'JetBrains Mono', monospace;
+    font-size: 9.5px;
+    color: var(--emerald);
+    background: var(--emerald-dim);
+    border-radius: 4px;
+    padding: 1px 5px;
+  }
+
+  /* ---------- Audit trail / timeline ---------- */
+  .timeline{ position:relative; padding-left: 26px; }
+  .timeline::before{
+    content:"";
+    position:absolute; left: 7px; top:6px; bottom:6px;
+    width: 1.5px;
+    background: linear-gradient(var(--gold) 0%, var(--hairline) 30%, var(--hairline) 100%);
+  }
+  .job{ position:relative; margin-bottom: 14px; }
+  .job::before{
+    content:"";
+    position:absolute; left: -26px; top: 18px;
+    width: 11px; height:11px; border-radius:50%;
+    background: var(--obsidian);
+    border: 2px solid var(--slate);
+  }
+  .job.active::before{
+    border-color: var(--gold-bright);
+    background: var(--gold);
+    box-shadow: 0 0 0 4px rgba(201,169,98,0.16);
+  }
+  .job.origin::before{ border-color: var(--emerald); background: var(--emerald); }
+
+  .job-head{
+    width:100%;
+    text-align:left;
+    background: var(--graphite);
+    border: 1px solid var(--hairline);
+    border-radius: var(--radius);
+    padding: 14px 16px;
+    color: var(--ivory);
+    cursor: pointer;
+    display:flex; justify-content:space-between; align-items:center; gap:10px;
+  }
+  .job-head-main{ min-width:0; }
+  .job-role{ font-weight:700; font-size: 14px; }
+  .job-org{ font-size: 12.5px; color: var(--gold-bright); margin-top:2px; }
+  .job-meta{ font-family:'JetBrains Mono', monospace; font-size: 10px; color: var(--slate); margin-top:5px; letter-spacing:0.03em; }
+
+  .flag{
+    font-family:'JetBrains Mono', monospace;
+    font-size: 9px; letter-spacing:0.08em;
+    color: var(--emerald);
+    background: var(--emerald-dim);
+    border: 1px solid rgba(63,156,120,0.4);
+    border-radius: 5px;
+    padding: 3px 7px;
+    white-space: nowrap;
+    flex-shrink:0;
+  }
+
+  .chev{ transition: transform 0.25s ease; flex-shrink:0; color:var(--slate); }
+  .job-head[aria-expanded="true"] .chev{ transform: rotate(180deg); }
+
+  .job-body{
+    max-height:0;
+    overflow:hidden;
+    transition: max-height 0.35s ease;
+    background: rgba(255,255,255,0.015);
+    border-left: 1px solid var(--hairline);
+    border-right: 1px solid var(--hairline);
+    border-bottom: 1px solid var(--hairline);
+    border-radius: 0 0 var(--radius) var(--radius);
+    margin-top:-1px;
+  }
+  .job-body ul{ margin:0; padding: 14px 16px 14px 30px; font-size: 13px; color:#cbccc5; }
+  .job-body li{ margin-bottom:7px; }
+  .job-body li::marker{ color: var(--gold); }
+
+  /* ---------- Education ---------- */
+  .edu-card{ display:flex; gap:14px; align-items:flex-start; }
+  .edu-icon{ flex-shrink:0; margin-top:2px; }
+  .edu-deg{ font-weight:700; font-size:14px; margin-bottom:2px; }
+  .edu-sub{ font-size:12.5px; color:var(--slate); }
+  .edu-honors{
+    display:inline-block; margin-top:8px;
+    font-family:'JetBrains Mono', monospace;
+    font-size: 9.5px; letter-spacing:0.08em;
+    color: var(--gold-bright); background: rgba(201,169,98,0.1);
+    border: 1px solid var(--hairline); border-radius:5px; padding:3px 8px;
+  }
+
+  footer{
+    text-align:center; margin-top: 44px;
+    font-family:'JetBrains Mono', monospace;
+    font-size: 10px; color: var(--slate); letter-spacing:0.1em;
+  }
+
+  @media (prefers-reduced-motion: reduce){
+    .badge::after{ animation:none; }
+    .meter-fill{ animation:none; width:96%; }
+    html{ scroll-behavior:auto; }
+    .job-body{ transition:none; }
+  }
+
+  @media (min-width: 560px){
+    body{ padding-top: 48px; }
+  }
 
   @media print{
     #downloadBtn{ display:none; }
-    body{ padding: 15mm 18mm; max-width: 100%; }
-    h2{ break-after: avoid; }
-    .job{ break-inside: avoid; }
-  }
-
-  @page{
-    margin: 0;
+    body{ background:#fff; color:#111; padding:20px; }
+    .badge, .card, .job-head{ box-shadow:none; }
+    .job-body{ max-height:none !important; }
   }
 </style>
 </head>
 <body>
 
-<button id="downloadBtn" onclick="downloadResume()">Download PDF</button>
+<div class="wrap">
 
-<h1>GAMYA ANUSHA</h1>
-<div class="title">SAP Security &amp; GRC Consultant</div>
-<div class="contact">
-  <span>gamyaanusha448@gmail.com</span>
-  <span>+91 7013298458</span>
-  <span>Hyderabad, India 530027</span>
+  <div class="file-tag">
+    <span><span class="dot"></span>PERSONNEL FILE</span>
+    <span>REV. 2026.07</span>
+  </div>
+
+  <!-- ===== BADGE / HERO ===== -->
+  <div class="badge">
+    <div class="stamp">Verified</div>
+    <div class="badge-top">
+      <div class="chip"></div>
+      <div class="id-code">ID // GA&#8209;2016<strong>ACTIVE</strong></div>
+    </div>
+
+    <h1 class="badge-name">Gamya Anusha</h1>
+    <div class="badge-title">SAP Security &amp; GRC Consultant</div>
+
+    <div class="clearance">
+      <div class="clearance-label"><span>Authorization Level</span><span>Executive · Granted</span></div>
+      <div class="meter"><div class="meter-fill"></div></div>
+    </div>
+
+    <div class="contact-row">
+      <div>
+        <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="m2 7 10 6 10-6"/></svg>
+        <a href="mailto:gamyaanusha448@gmail.com">gamyaanusha448@gmail.com</a>
+      </div>
+      <div>
+        <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.12.9.34 1.79.65 2.65a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.43-1.27a2 2 0 0 1 2.11-.45c.86.31 1.75.53 2.65.65A2 2 0 0 1 22 16.92z"/></svg>
+        <a href="tel:+917013298458">+91 70132 98458</a>
+      </div>
+      <div>
+        <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg>
+        Hyderabad, India · 530027
+      </div>
+    </div>
+  </div>
+
+  <!-- ===== SUMMARY ===== -->
+  <h2><span class="idx">§01</span> System Overview</h2>
+  <div class="card summary">
+    <p>SAP Security &amp; GRC Lead with 6+ years of experience delivering and governing enterprise SAP security programs across transportation, insurance, and consumer industries. Specialized in SAP Security architecture, SAP GRC Access Control (AC 12.0), S/4HANA security, SAP Fiori authorizations, SAP BTP security, and SAP IAG, with proven success in large-scale transformations. Currently leading SAP security strategy and implementation at Capgemini, driving secure, compliant, and scalable authorization models across complex SAP landscapes. Previously held senior consulting roles at Marlabs and LTI, and started as an Associate SAP Security Consultant at IBM, leading and supporting ECC to S/4HANA migrations, global rollouts, implementations, and SAP HANA 2.0 (XSA/XSC) security initiatives.</p>
+  </div>
+
+  <!-- ===== SKILLS ===== -->
+  <h2><span class="idx">§02</span> Authorization Matrix</h2>
+  <div class="card">
+    <div class="matrix">
+      <span class="tag"><span class="code">AC</span>GRC Access Control 12.0</span>
+      <span class="tag"><span class="code">MOD</span>ARA · ARM · EAM · BRM</span>
+      <span class="tag"><span class="code">S4</span>S/4HANA Migration &amp; Upgrade</span>
+      <span class="tag"><span class="code">FI</span>Fiori Security &amp; Role Design</span>
+      <span class="tag"><span class="code">IAG</span>Identity Access Governance</span>
+      <span class="tag"><span class="code">BTP</span>SAP BTP Security</span>
+      <span class="tag"><span class="code">HDB</span>HANA Security (XSA/XSC)</span>
+      <span class="tag"><span class="code">RB</span>Rollout &amp; Role Redesign</span>
+      <span class="tag"><span class="code">WF</span>MSMP &amp; BRF+ Configuration</span>
+      <span class="tag"><span class="code">CL</span>Cloud User &amp; Role Management</span>
+      <span class="tag"><span class="code">SOD</span>Segregation of Duties</span>
+      <span class="tag"><span class="code">CMP</span>Regulatory Compliance (SOC)</span>
+    </div>
+  </div>
+
+  <!-- ===== EXPERIENCE / AUDIT TRAIL ===== -->
+  <h2><span class="idx">§03</span> Audit Trail</h2>
+  <div class="timeline" id="timeline">
+
+    <div class="job active">
+      <button class="job-head" aria-expanded="true">
+        <div class="job-head-main">
+          <div class="job-role">Senior Consultant</div>
+          <div class="job-org">Capgemini · Hyderabad, India</div>
+          <div class="job-meta">12/2022 — CURRENT</div>
+        </div>
+        <span class="flag">In progress</span>
+        <svg class="chev" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="m6 9 6 6 6-6"/></svg>
+      </button>
+      <div class="job-body">
+        <ul>
+          <li>Led gap analysis on ECC to S/4HANA conversion projects and assessed post-migration security implications.</li>
+          <li>Designed Fiori-based access concepts and role design for end users; set up the GRC Fiori end-user launchpad.</li>
+          <li>Conducted GRC ruleset impact analysis during S/4HANA upgrades and integrated GRC into S/4HANA systems.</li>
+          <li>Customized MSMP workflows and leveraged BRF+ to configure complex provisioning and approval processes in ARM.</li>
+          <li>Managed user, role, and access control for SAP Cloud-based business software.</li>
+          <li>Served as primary client-facing point of contact, providing weekly status updates.</li>
+          <li>Partnered with business process owners to define and implement mitigating controls for residual risks.</li>
+          <li>Designed and implemented automated controls for key financial and operational processes using SAP GRC, in line with SOC compliance.</li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="job">
+      <button class="job-head" aria-expanded="false">
+        <div class="job-head-main">
+          <div class="job-role">Senior Consultant</div>
+          <div class="job-org">Marlabs · Bangalore, India</div>
+          <div class="job-meta">05/2022 — 12/2022</div>
+        </div>
+        <span class="flag">Closed</span>
+        <svg class="chev" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="m6 9 6 6 6-6"/></svg>
+      </button>
+      <div class="job-body">
+        <ul>
+          <li>Integrated SAP GRC across S/4HANA, Fiori, and Solution Manager systems.</li>
+          <li>Supported SAP BTP onboarding, including user provisioning and configuration of organizations and spaces.</li>
+          <li>Mitigated access risks through advanced GRC functions and managed GRC/SAP upgrades and cloud incidents.</li>
+          <li>Implemented Access Violation Management to identify, analyze, and mitigate access risks; monitored critical data changes in ERP and S/4HANA.</li>
+          <li>Supported multiple SAP rollout projects across business units.</li>
+          <li>Managed the AMS team and served as point of contact for the S/4HANA migration project.</li>
+          <li>Gathered requirements from business process owners and facilitated seamless BTP onboarding.</li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="job">
+      <button class="job-head" aria-expanded="false">
+        <div class="job-head-main">
+          <div class="job-role">SAP Security Consultant</div>
+          <div class="job-org">LTI · Hyderabad, India</div>
+          <div class="job-meta">10/2021 — 05/2022</div>
+        </div>
+        <span class="flag">Closed</span>
+        <svg class="chev" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="m6 9 6 6 6-6"/></svg>
+      </button>
+      <div class="job-body">
+        <ul>
+          <li>Served as subject matter expert for S/4HANA migration projects and designed central hub configuration for Fiori roles.</li>
+          <li>Created roles for Planning and BI modules with required permissions per project requirements.</li>
+          <li>Built tiles and catalogs, and troubleshot authorization issues in Fiori for end users.</li>
+          <li>Executed Firefighter configuration and used MSMP to streamline user access automation.</li>
+          <li>Engaged in audit activities and supported S/4HANA upgrades and proactive system analysis.</li>
+          <li>Managed and facilitated UAT, cutover, and hypercare, with Go-Live and production support.</li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="job origin">
+      <button class="job-head" aria-expanded="false">
+        <div class="job-head-main">
+          <div class="job-role">Associate SAP Security Consultant</div>
+          <div class="job-org">IBM India Pvt. Ltd. · Bangalore, India</div>
+          <div class="job-meta">06/2016 — 12/2016 · ORIGIN</div>
+        </div>
+        <span class="flag">Closed</span>
+        <svg class="chev" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="m6 9 6 6 6-6"/></svg>
+      </button>
+      <div class="job-body">
+        <ul>
+          <li>Served as user and role administrator on an SAP support project.</li>
+          <li>Investigated and responded to security incidents and breaches within SAP environments.</li>
+          <li>Managed users and roles across S/4HANA, Fiori, and Solution Manager.</li>
+          <li>Contributed to a role-redesign project built from the ground up.</li>
+        </ul>
+      </div>
+    </div>
+
+  </div>
+
+  <!-- ===== EDUCATION ===== -->
+  <h2><span class="idx">§04</span> Credentials</h2>
+  <div class="card edu-card">
+    <div class="edu-icon">
+      <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="#c9a962" stroke-width="1.6"><path d="M22 10 12 5 2 10l10 5 10-5Z"/><path d="M6 12v5c0 1.5 3 3 6 3s6-1.5 6-3v-5"/></svg>
+    </div>
+    <div>
+      <div class="edu-deg">Bachelor of Engineering — Applied Electronics &amp; Communication</div>
+      <div class="edu-sub">JNTU-K</div>
+      <span class="edu-honors">Awarded with Distinction</span>
+    </div>
+  </div>
+
+  <footer>END OF FILE — GA&#8209;2016 — ALL SYSTEMS NOMINAL</footer>
+
 </div>
 
-<h2>Summary</h2>
-<p>
-SAP Security &amp; GRC Lead with 6+ years of experience delivering and governing enterprise SAP security
-programs across transportation, insurance, and consumer industries. Specialized in SAP Security architecture,
-SAP GRC Access Control (AC 12.0), S/4HANA security, SAP Fiori authorizations, SAP BTP security, and SAP IAG,
-with proven success in large-scale transformations. Currently leading SAP security strategy and implementation
-at Capgemini (since December 2022), driving secure, compliant, and scalable authorization models across complex
-SAP landscapes. Previously held senior consulting roles at Marlabs and LTI, and started as an Associate SAP
-Security Consultant at IBM, leading and supporting ECC to S/4HANA migrations, global rollouts, implementations,
-and SAP HANA 2.0 (XSA/XSC) security initiatives.
-</p>
+<button id="downloadBtn" onclick="downloadResume()" aria-label="Download resume as PDF">
+  <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M12 3v12"/><path d="m7 10 5 5 5-5"/><path d="M5 21h14"/></svg>
+</button>
 
-<h2>Skills</h2>
-<ul class="skills-list">
-  <li>SAP GRC Access Control (AC 12.0) - Implementation &amp; Enhancements</li>
-  <li>SAP GRC Modules: ARA, ARM, EAM, BRM</li>
-  <li>SAP S/4HANA Migration, Upgrade &amp; Implementation</li>
-  <li>SAP Fiori Security &amp; Role Design</li>
-  <li>SAP IAG (Identity Access Governance)</li>
-  <li>SAP BTP Security</li>
-  <li>SAP HANA Security (XSA/XSC)</li>
-  <li>SAP Rollout &amp; Role Redesign</li>
-  <li>MSMP Workflow &amp; BRF+ Configuration</li>
-  <li>SAP Cloud - User &amp; Role Management, Access Control</li>
-  <li>Segregation of Duties (SoD) &amp; Risk Mitigation</li>
-  <li>Regulatory Compliance (SOC, Audit Support)</li>
-</ul>
-
-<h2>Work History</h2>
-
-<div class="job">
-  <div class="job-header"><span>Capgemini - Senior Consultant</span><span>12/2022 - Current</span></div>
-  <div class="job-sub">Hyderabad, India</div>
-  <ul>
-    <li>Led gap analysis on ECC to S/4HANA conversion projects.</li>
-    <li>Performed upgrade steps to assess post-migration security implications.</li>
-    <li>Designed Fiori-based access concept and role design for end users.</li>
-    <li>Conducted GRC ruleset impact analysis during S/4HANA upgrades.</li>
-    <li>Integrated SAP GRC into S/4HANA systems and performed GRC support package upgrades.</li>
-    <li>Worked on SAP Cloud-based business software for user and role management, security, and access control.</li>
-    <li>Served as primary client-facing point of contact, providing weekly status updates.</li>
-    <li>Set up GRC Fiori end-user launchpad and end-to-end access provisioning.</li>
-    <li>Customized MSMP workflows for complex approval scenarios.</li>
-    <li>Utilized BRF+ framework to configure complex provisioning and approval processes in ARM.</li>
-    <li>Designed Fiori-based access request pages for GRC key users.</li>
-    <li>Collaborated with business process owners to define, document, and implement mitigating controls for residual risks.</li>
-    <li>Leveraged SAP GRC to manage enterprise risk, automate internal controls, and ensure compliance with regulations such as SOC.</li>
-    <li>Designed, configured, and implemented automated controls for key financial and operational processes using SAP GRC.</li>
-  </ul>
-</div>
-
-<div class="job">
-  <div class="job-header"><span>Marlabs - Senior Consultant</span><span>05/2022 - 12/2022</span></div>
-  <div class="job-sub">Bangalore, India</div>
-  <ul>
-    <li>Integrated SAP GRC across multiple platforms including S/4HANA, Fiori, and Solution Manager systems.</li>
-    <li>Supported SAP BTP-related activities, including onboarding users and configuring organizations and spaces.</li>
-    <li>Mitigated access risks through advanced GRC functions and handled GRC and SAP upgrades.</li>
-    <li>Managed SAP Cloud-related incidents and issues.</li>
-    <li>Applied strong understanding of mitigating controls across SAP landscapes.</li>
-    <li>Supported multiple SAP rollout projects across business units.</li>
-    <li>Implemented Access Violation Management for identifying, analyzing, and mitigating access risks.</li>
-    <li>Monitored critical changes to data in SAP ERP and S/4HANA in the context of Access Violation Management.</li>
-    <li>Performed security analysis, design, and implementation for SAP systems.</li>
-    <li>Managed the AMS team and served as point of contact for the S/4HANA migration project.</li>
-    <li>Gathered requirements from diverse business process owners and facilitated seamless BTP onboarding.</li>
-    <li>Collaborated with cross-functional teams to resolve SAP security-related issues.</li>
-  </ul>
-</div>
-
-<div class="job">
-  <div class="job-header"><span>LTI - SAP Security Consultant</span><span>10/2021 - 05/2022</span></div>
-  <div class="job-sub">Hyderabad, India</div>
-  <ul>
-    <li>Served as subject matter expert for S/4HANA migration projects.</li>
-    <li>Designed central hub configuration for Fiori roles.</li>
-    <li>Actively engaged in audit activities and supported S/4HANA upgrades.</li>
-    <li>Created roles for different modules (Planning, BI) with required permissions per project requirements.</li>
-    <li>Created tiles and catalogs, and troubleshot authorization issues in Fiori for end users.</li>
-    <li>Executed Firefighter configuration and leveraged MSMP to streamline user access automation.</li>
-    <li>Gained hands-on experience in role-building activities.</li>
-    <li>Conducted proactive system analysis and provided Go-Live and production support as needed.</li>
-    <li>Managed and facilitated UAT, cutover, and hypercare processes.</li>
-  </ul>
-</div>
-
-<div class="job">
-  <div class="job-header"><span>IBM India Pvt. Ltd. - Associate SAP Security Consultant</span><span>06/2016 - 12/2016</span></div>
-  <div class="job-sub">Bangalore, India</div>
-  <ul>
-    <li>Served as user and role administrator on an SAP support project.</li>
-    <li>Investigated and responded to security incidents and breaches within SAP environments.</li>
-    <li>Managed users and roles across platforms including S/4HANA, Fiori, and Solution Manager.</li>
-    <li>Contributed to a role-redesign project built from the ground up.</li>
-  </ul>
-</div>
-
-<h2>Education</h2>
-<div class="edu">
-  <p><strong>Bachelor of Engineering</strong>, Applied Electronics &amp; Communication - JNTU-K (with Distinction)</p>
-</div>
 <script>
-const RESUME_PDF_BASE64 = "JVBERi0xLjQKJZOMi54gUmVwb3J0TGFiIEdlbmVyYXRlZCBQREYgZG9jdW1lbnQgKG9wZW5zb3VyY2UpCjEgMCBvYmoKPDwKL0YxIDIgMCBSIC9GMiAzIDAgUiAvRjMgNCAwIFIgL0Y0IDUgMCBSCj4+CmVuZG9iagoyIDAgb2JqCjw8Ci9CYXNlRm9udCAvSGVsdmV0aWNhIC9FbmNvZGluZyAvV2luQW5zaUVuY29kaW5nIC9OYW1lIC9GMSAvU3VidHlwZSAvVHlwZTEgL1R5cGUgL0ZvbnQKPj4KZW5kb2JqCjMgMCBvYmoKPDwKL0Jhc2VGb250IC9IZWx2ZXRpY2EtQm9sZCAvRW5jb2RpbmcgL1dpbkFuc2lFbmNvZGluZyAvTmFtZSAvRjIgL1N1YnR5cGUgL1R5cGUxIC9UeXBlIC9Gb250Cj4+CmVuZG9iago0IDAgb2JqCjw8Ci9CYXNlRm9udCAvWmFwZkRpbmdiYXRzIC9OYW1lIC9GMyAvU3VidHlwZSAvVHlwZTEgL1R5cGUgL0ZvbnQKPj4KZW5kb2JqCjUgMCBvYmoKPDwKL0Jhc2VGb250IC9IZWx2ZXRpY2EtT2JsaXF1ZSAvRW5jb2RpbmcgL1dpbkFuc2lFbmNvZGluZyAvTmFtZSAvRjQgL1N1YnR5cGUgL1R5cGUxIC9UeXBlIC9Gb250Cj4+CmVuZG9iago2IDAgb2JqCjw8Ci9Db250ZW50cyAxMSAwIFIgL01lZGlhQm94IFsgMCAwIDYxMiA3OTIgXSAvUGFyZW50IDEwIDAgUiAvUmVzb3VyY2VzIDw8Ci9Gb250IDEgMCBSIC9Qcm9jU2V0IFsgL1BERiAvVGV4dCAvSW1hZ2VCIC9JbWFnZUMgL0ltYWdlSSBdCj4+IC9Sb3RhdGUgMCAvVHJhbnMgPDwKCj4+IAogIC9UeXBlIC9QYWdlCj4+CmVuZG9iago3IDAgb2JqCjw8Ci9Db250ZW50cyAxMiAwIFIgL01lZGlhQm94IFsgMCAwIDYxMiA3OTIgXSAvUGFyZW50IDEwIDAgUiAvUmVzb3VyY2VzIDw8Ci9Gb250IDEgMCBSIC9Qcm9jU2V0IFsgL1BERiAvVGV4dCAvSW1hZ2VCIC9JbWFnZUMgL0ltYWdlSSBdCj4+IC9Sb3RhdGUgMCAvVHJhbnMgPDwKCj4+IAogIC9UeXBlIC9QYWdlCj4+CmVuZG9iago4IDAgb2JqCjw8Ci9QYWdlTW9kZSAvVXNlTm9uZSAvUGFnZXMgMTAgMCBSIC9UeXBlIC9DYXRhbG9nCj4+CmVuZG9iago5IDAgb2JqCjw8Ci9BdXRob3IgKEdhbXlhIEFudXNoYSkgL0NyZWF0aW9uRGF0ZSAoRDoyMDI2MDczMDE0MTExOSswMCcwMCcpIC9DcmVhdG9yIChcKHVuc3BlY2lmaWVkXCkpIC9LZXl3b3JkcyAoKSAvTW9kRGF0ZSAoRDoyMDI2MDczMDE0MTExOSswMCcwMCcpIC9Qcm9kdWNlciAoUmVwb3J0TGFiIFBERiBMaWJyYXJ5IC0gXChvcGVuc291cmNlXCkpIAogIC9TdWJqZWN0IChcKHVuc3BlY2lmaWVkXCkpIC9UaXRsZSAoR2FteWEgQW51c2hhIC0gU0FQIFNlY3VyaXR5ICYgR1JDIENvbnN1bHRhbnQgLSBSZXN1bWUpIC9UcmFwcGVkIC9GYWxzZQo+PgplbmRvYmoKMTAgMCBvYmoKPDwKL0NvdW50IDIgL0tpZHMgWyA2IDAgUiA3IDAgUiBdIC9UeXBlIC9QYWdlcwo+PgplbmRvYmoKMTEgMCBvYmoKPDwKL0ZpbHRlciBbIC9BU0NJSTg1RGVjb2RlIC9GbGF0ZURlY29kZSBdIC9MZW5ndGggMjE2Ngo+PgpzdHJlYW0KR2IhI11oLEUmZiY6YGxIZlZdM2E2XHQsV09GJyRQIW1RdDo+UzxxJCRub0l1TiI0VF8sb04uSHM3az82KjBcX2BfRnUkWzlNQXU0PThVYkBbMElgTXAkPz1VIU0lQm1rZmEuVExcViJhRFMkO0okVE9eR0lHPUBuLVtVPT4oXkBeOFwiWDtfNCpGbVVIYXFWLFdTdFEiLkpfbkdMbHVdQG0lOSZzWTlBUUBZQGQ3QCIuOSlubz1wK1ZeXElcajYpVjIkWVgoMmpcbUNHciZUcjxDW1U5ITQiU1FLZS0tVVU1LlVlWTQjMHMrayhzLSRMV0Y8Pl9Tblw2IkdXWEF0Y2EiISI+N1pJcW46WV9zWjZhIitXR2JxS0hpLVsmMHAvbWhNM3FKRHFgaW0/aTllbFluW3VYWipkO3RPXllGOlFONEVDVi84aTlgTnMxL0JkLTo9WChKYGhqcCFOMkwiInRNTFolQVw8b3FDNC0rOD5gTTAsYjB1KVktImdDVEYvXmVSVDpmXkhUdUdmQ1FLMjIhaFonVmEoXUlwclooN0M/TDJUKGBuQEBMJlA6WUVpKFw3Im46c2E9K11USUxSPiIhKmwkYkJZV1JZLmlnNjFMbl9BKGAuJXJYND8rbHQ6LiUpS0xsJzJ0Wy81ZkFdMFQrdSdPTks3JUFEUkI9QXE8U2VEY3NwaFI3WUM1WS9kQHNhQmM4YDxxJllhPDtiWi9ZL0E5VFI+UG05aUs1UShQK1ojLTpYKF9ULCojQEVwbChAYj5qbUZtWytCS2FxPmQtTmxGbWNuTEBwXGJtUD8jTyEqNU9tXWAsLWplRihXKHIsVjEtM1w3Q25fdDAwXSVPSmpQSC1LTlpOXS8iPUFMY1lvM2FzT15uaDZmXSo5ZkE/OHUzKjtGOXNCR0pLV2RhJk1bW0otVk1XWkE0PVdzSStpSEJBbWlRN0tQKUpGMjtkX0ovUCdDP0dmNnAtNysxUSE1MDRgb0VEUFhJQnVDQVdVLj5HS1VfQUtDYSk6QyIpbVZnWDs9dGhXbUZhWiMzdXRTPFIsVyM9PmBiZzgndShRamUwclFuOlFbJ08mUG89VGUuP2gnIjRxWWMjdWVvQD5NXjFmRUhNUSlQWC1sVz4pLHBpTTJGNj42ZmcyY2EsaVhbYFs/c04lQUJVdSgxXyhNb2xOImwsQVc5TyFfcCNMQ20pcFtRSTwkOT1XMVB0YCl0V1tZMVp0a0JMP0gtP1k4OUVRZUNVIWkpKmpbJEExaTxCQDYpXzRQOS0mVG02KjlIdVVsZkpRWldpLSFYaT4jVWhgRUUvPU8nUUFGL1A3Yy9zUGhqdDdLJC9APVNiQzQyJTsiJVgiNWYlJTRXa3JVcVdJLEoxbiNMQzVqJVteSCIva3JINzFFRyNBJ0BRIm0xPUFwP0lMJ2JhTEZZNHBgJShhZllTMCtrZ0wpLTo4WDNxQUs1TVpmbzssNmphYFBbIjFJLWZeamZqUylWbkJfTnEybXU5cFhCV1BJNFhXYFRXKT49YzZmbCFQOlhdImlUYl9OXU4xdENGITxMX1dTP2crU1dONGZNUD5XZEddcFtzM3BXM0pqPFk7SzhvUUBnK0x0aWZsIzRBX2FdRUxXQ3VBKEoiLSQoJ2NuLyIpQjJSJFpjT01AUUtpQE1hcDQxIUE6IXM4byZXMWBWMFlTWyUvUHFuLk8ubyFOJmdvMUErYSRpRTVIWF1mXi10MjtDTGxbRWpyUltMKnFqK1ktLFU8bFduNS9rczpyM2FgZ2tgVF9xLjZARSgsSkgmW102YGw9VyI6V2VuPldLc0pMZjdJREJLKD1AL1RsLyVVKG1xa15JSFBSVlJZOlRaYHVrO1MpWjAtKGttKUd0VCQ5TDVlPHAsY0QzaFchUktXPDVVcEduVGg4bUY/bitTT3BnVyFzMGBSdENha0pmSHI2TVpINjRMX2s5Ljo1JkleUS44aV5RMVNeYzAiW0oxcXA7ZVVVMEFcYSMqWlpGSXBjTj9Kc1ZwMldBRyhELWdXPVJCUWE+NSpkaC9kIiI9VVVqOW1iKDk4QktoTU4/Uklsb0tJTlNhOD1sM0gnNTJOPGdxT3QydG1UXyllcU8pKVdAOWxgJWwuRz5QOFMmO2dXP0wpZ1dLOzMxS1lwMGBiXlNzMyZkTXVdIlEyQk1MZGttIyZxJCVRVW5cV3EoISk1MmA8PkMmIiFRVlNcZSgpX1RGPzMtTSEoMExkN1BvZGxOYDhrP2Fwaz48N0hWdU5pbVEqUj0mKVVxYyokJlFhNSpWTTVMJ11jLE5uVDNRaj1tQ0YrOmtrY2NGbm9XaTNVYyppbkV0SjNfcSFYbiQ0I3FNZ0psPC0iXnBkWiVSTUd1aEpxOXJVUVZjQ3NAOjQ+PWFWMmlvQ0xcazA+MlxvI19nKyEkN0hcUXM0LzNyIVJxOixCJ0BoPS5eSCwlRmE1NyZgR14laTZjQEReY3MjJyVNNFAwdEw8LGNBW0lKPT9eXFFRZFdDMVI4VGdJYCtYYGFSbmg+X0ozKFUjOyY3X0lnYjhqVWplOSlDUGEtTjk+SGxiSyFcR0A6YTwuUCQ2OjVIJmRGZjY+XlVbNExlNCsnRCU+TzkwKmleaGY+REhAQGVRRzE5WlA3TiJGL0ZXR2ZgRjNvJUIqPnRcMlFAVD4/cllDRT4iajhNbDpBckduJVIjZFRxWjIrYkNMYyRaOT1NS1tcJideaGVGZ2ZFYmBSLmxBJUA8Y1VwNixpUiQ4YUZXZFNubDgsdVRXcyZnLGgmIjY4PSpyVWJIajZsPC1lY0VPSkFVXixyJmNiWFZTaTEuVTxoQ0dTTEVjZUpiNCU8MTFaalZAX1txVWoib1E1bFZUVWZfWmBwL2AoQH4+ZW5kc3RyZWFtCmVuZG9iagoxMiAwIG9iago8PAovRmlsdGVyIFsgL0FTQ0lJODVEZWNvZGUgL0ZsYXRlRGVjb2RlIF0gL0xlbmd0aCAyMTkwCj4+CnN0cmVhbQpHYiEjXjlsbyNaJkFANy5vUClNJTEwPlZAaS5yRS5ARm44ZUphQ0xGNW9SWmVQKHEyPjg0YC0vaHNNQFIoYl4nbkN0NVtUUG1uWCdcRE1EQ0ldakouNEZIdHVCOksnbzBBdTM+Iz0hYVgkTioyPiEvaGYrPmVLcShiLTApMSM1cDk4IVk6WFcqMDkrcG9vXkRLKzgmLi5hSiJDWDRdaXVWb0Q3PCduMFdDVFlCMGomTmtRWDFxdEljaWtfQ0RII042cnQsTm9aNUU+ND9zVjBHYyFjPmYyQEE/VEczQm4sN0Q3WyY5bCM8X24jJFciUjA9b1oobD5IVilOJzo7U2FpOzE9cCheVzJRbi4+KitFNCZQMEYyL2xpOlAiZCNrMC5jVVpyNCs6QFRhTm8xUT8wPUpmIVdLRUJLViwxO1NqOF9jTDl0VFFqWFBiUXE/YmN0MGt1aG44YExpalUoOCopO2xVcT42KSFdbmknVEpabSwoSEB0N2ZMNiNhQG11YCI4WzdDW3NTLls1I09Xa0VwSzEtbiY0PTt0TCMvWzBlJVRaS0RCPjAiYC1rSjFjVzciK1RLRFMhJmlUSDJgMSJWazAuKChKT0hFLnNjbENhMkooLzlNblpbXS06VSpGPnQmLyg0TWh1V1cwQEdKPWNBU2VAKTRwV0AibzBRZ2IoViUiZUFsckwiJj0xJ0A0b29vR1piUXFNR0hpN0ImJ3NdaSdLKDZvJWpMcEFnTmBLdFYyIydTL2ZXKj0jNSwscl87YVVLWlFgdEs8O1tHQjczXkBwXjNNRXRDOjtBQFJvM2YyV0BoRWsvI2JEZVwuJktRJVE3RjFRczcsQEVmSUNcWidmWWtHV1U9NDRiWUVBMXVabCgwIWddUiU7cCU5LydwQHBHY29ldT02T2lDVWo5Tig4NicvQV46PEpYU2xzOT5DckI/a18zKTsla2ZAM15SQmdhKGMnPmEsZUNBQTI6YW1wNXBQUi4tPEdyXz9BbTs1M0A5OS82NzUzLXMpV0RbWXBfcUBbYVlJLSg5PURlJU0rdD9XPWk+WGlmKF5Kajxic2Y/ZUUkbVUxTU1pbEUmLVovMCIqKjM8IzpyUlA5dHU7RCsmdU9tU0ZIdVFnTmZSTEwjbWBdInVzV2Q6cXJBPCFHZENGYiRqZWw9MSIuYjdqYSUxcERqXiNiaGFSZTFvXmJMRWMiN2BVO0VTVGk7QDI2Y001QmU8RTJmZkpNUD9XQWRjO1BfQ2ZuX11PJmY0RCwxKGJMQ09LVDBiUlo9MSZCPVtJVjlQSmxxQ28vWj5TT0Qia1ZoUmxub15MWGFgZlRXbCVtLjwyK1s4bW1RUihoNjZbKHMrSSNSPilWQEA+NXBxZlRgckVFOUYxSUZeSTFHZiVfI1BzKDg0MlNjUT5ROmshJTtvU3RITStpR2ltYF5YXWQvazw6YW1bST4zcigmNHQkbi9GZl42ZSlIVSI8RmZYZF1XNnJxKEBETDlvWzcjZDFWY0g4VExhSDdSLEQ4ZStmTCgnSFw1Y0NKNDljNTR0NWUuUyhgXD9lU01icU1EXyxLN0VeNkoyYzQ+R1BkPk0qUUVGcmoqZCJhcE5edD4xPFVqYEY9cjlBIjBibjZvLyI6WjFnTi9bRGNoLz1aNCIwWS8/UlIuPVVUX0Q6ZSUmPXEmTi5aSDYiKmlgXXF1ZjwrPXFnV1BuTCNhSVtpNENLNjhLNEBwVDZnSyEnUXJVUixzMGQzdCMtSC5GbXVedUxoKDoqKHE3TUQjbStvZHUyTk1kIy4jLUI7LSo+RE9fIWdXZ0BjI0lrL3NqTCJPPkNDbnE9L0FCWHJRVWVhWiInWC1fLS4tKUxqb01KSmFlRUBIamw6QWBOQ1VddVBHMGRYLyteLG9kLnFOSG4tVlFZL0Q8NztBOydNQGJOTmYwJlE+WHIkSiJGLVFlW0ZFOmw0Q29ZdGsmMiJbKyxcWnIlbVZzRk8vKm9GPzRMbi1YM2RROXJMRyNJLnFYbzVaczE0ZTFnPURKZyguYUgqQ0AqW2dZSC1aVUdJN1RocHImOSg0JFhbRzxHPCY/VCQ6ZUw5bVk0XlB0UEBjOTEncksyJjsoPU1IJ1AuWkhKTERKXiFXazQmQlchOVw8TTVdX21MWU1pYktkYnNvRUwnNVxkZyNOOmsoQStlVVBtMlwmcTF0ODxxOnJRTmJDK2lRMktDUU9dZl9EIzZlUz9MZjwsIUpOSE8sO2wtQSddZiEpKld0XF9hVis9bFFNajlmZC5PcCxZakstc3IsbVZQSEk0WV51PmVaU1hrZC0zXlBpZDQkR14vVUtFdTtLXCdSVlNvSSRRaGthPTNNK2s5UlVGb1JfUT1qKUEiRVU9XGk5akUsYC0qbChoTEN1QTtRYDZxa2tIT19dT2wwJj8zTTg9S1ZLdFVzQDgoU1xUbGlYbSpgXzhidTIlOjo2Q21URWVqaC1YWE9tJ2U5QCFKK2hoa2Ncb2tQJkgsRE41KF1INm83WGYpRlxHdUtMKDVjVjczUmIrUkRHYjFSRmxlWFdpZlo/UWlrKzBGK2RdJGpncGwzO3RzVTlPRydRQGJQZE9hRSdoN1ZyWSlLPzIzWFcyIyNpMWUkNzFVc0xfYktnZmY7QW4yWiUsRzo/UFVaZzdOZDdlZVhXbUxQSCtKRjJaTWwoLyw7JUg4MkYmbFtwKV45P2wvIlxJMi0lO1VmcTpnYnMhTShkMGAtbi9ubWVQTDFHRkJNNlhicWsiVz5KQktrbjA7YVpccWZnQS1RUUkzajs3cFdDSkdCTVxkMzNEajwkRTNiYHNPR1cnX01sOWVkOWpQNzRwQWEkOzNrLClMYiE3Y2dxZSw0NWpnZHJPNyEvTzFqR3U3OUo9NiMzZVtnJC1pRzc3dDNBLnFBWWVAVmItfj5lbmRzdHJlYW0KZW5kb2JqCnhyZWYKMCAxMwowMDAwMDAwMDAwIDY1NTM1IGYgCjAwMDAwMDAwNjEgMDAwMDAgbiAKMDAwMDAwMDEyMiAwMDAwMCBuIAowMDAwMDAwMjI5IDAwMDAwIG4gCjAwMDAwMDAzNDEgMDAwMDAgbiAKMDAwMDAwMDQyNCAwMDAwMCBuIAowMDAwMDAwNTM5IDAwMDAwIG4gCjAwMDAwMDA3MzQgMDAwMDAgbiAKMDAwMDAwMDkyOSAwMDAwMCBuIAowMDAwMDAwOTk4IDAwMDAwIG4gCjAwMDAwMDEzMTcgMDAwMDAgbiAKMDAwMDAwMTM4MyAwMDAwMCBuIAowMDAwMDAzNjQxIDAwMDAwIG4gCnRyYWlsZXIKPDwKL0lEIApbPDc4Y2FmODYxNWNkNzE5MmIxMjljN2M4ODM1ODIyYWU2Pjw3OGNhZjg2MTVjZDcxOTJiMTI5YzdjODgzNTgyMmFlNj5dCiUgUmVwb3J0TGFiIGdlbmVyYXRlZCBQREYgZG9jdW1lbnQgLS0gZGlnZXN0IChvcGVuc291cmNlKQoKL0luZm8gOSAwIFIKL1Jvb3QgOCAwIFIKL1NpemUgMTMKPj4Kc3RhcnR4cmVmCjU5MjMKJSVFT0YK";
-function downloadResume(){
-  const byteChars = atob(RESUME_PDF_BASE64);
-  const byteNumbers = new Array(byteChars.length);
-  for (let i = 0; i < byteChars.length; i++) {
-    byteNumbers[i] = byteChars.charCodeAt(i);
+  // Accordion behaviour for audit-trail entries
+  document.querySelectorAll('.job-head').forEach(btn => {
+    const body = btn.nextElementSibling;
+    const isOpen = btn.getAttribute('aria-expanded') === 'true';
+    body.style.maxHeight = isOpen ? body.scrollHeight + 'px' : '0px';
+
+    btn.addEventListener('click', () => {
+      const open = btn.getAttribute('aria-expanded') === 'true';
+      btn.setAttribute('aria-expanded', String(!open));
+      body.style.maxHeight = open ? '0px' : body.scrollHeight + 'px';
+    });
+  });
+
+  window.addEventListener('resize', () => {
+    document.querySelectorAll('.job-head[aria-expanded="true"]').forEach(btn => {
+      btn.nextElementSibling.style.maxHeight = btn.nextElementSibling.scrollHeight + 'px';
+    });
+  });
+
+  const RESUME_PDF_BASE64 = "JVBERi0xLjQKJZOMi54gUmVwb3J0TGFiIEdlbmVyYXRlZCBQREYgZG9jdW1lbnQgKG9wZW5zb3VyY2UpCjEgMCBvYmoKPDwKL0YxIDIgMCBSIC9GMiAzIDAgUiAvRjMgNCAwIFIgL0Y0IDUgMCBSCj4+CmVuZG9iagoyIDAgb2JqCjw8Ci9CYXNlRm9udCAvSGVsdmV0aWNhIC9FbmNvZGluZyAvV2luQW5zaUVuY29kaW5nIC9OYW1lIC9GMSAvU3VidHlwZSAvVHlwZTEgL1R5cGUgL0ZvbnQKPj4KZW5kb2JqCjMgMCBvYmoKPDwKL0Jhc2VGb250IC9IZWx2ZXRpY2EtQm9sZCAvRW5jb2RpbmcgL1dpbkFuc2lFbmNvZGluZyAvTmFtZSAvRjIgL1N1YnR5cGUgL1R5cGUxIC9UeXBlIC9Gb250Cj4+CmVuZG9iago0IDAgb2JqCjw8Ci9CYXNlRm9udCAvWmFwZkRpbmdiYXRzIC9OYW1lIC9GMyAvU3VidHlwZSAvVHlwZTEgL1R5cGUgL0ZvbnQKPj4KZW5kb2JqCjUgMCBvYmoKPDwKL0Jhc2VGb250IC9IZWx2ZXRpY2EtT2JsaXF1ZSAvRW5jb2RpbmcgL1dpbkFuc2lFbmNvZGluZyAvTmFtZSAvRjQgL1N1YnR5cGUgL1R5cGUxIC9UeXBlIC9Gb250Cj4+CmVuZG9iago2IDAgb2JqCjw8Ci9Db250ZW50cyAxMSAwIFIgL01lZGlhQm94IFsgMCAwIDYxMiA3OTIgXSAvUGFyZW50IDEwIDAgUiAvUmVzb3VyY2VzIDw8Ci9Gb250IDEgMCBSIC9Qcm9jU2V0IFsgL1BERiAvVGV4dCAvSW1hZ2VCIC9JbWFnZUMgL0ltYWdlSSBdCj4+IC9Sb3RhdGUgMCAvVHJhbnMgPDwKCj4+IAogIC9UeXBlIC9QYWdlCj4+CmVuZG9iago3IDAgb2JqCjw8Ci9Db250ZW50cyAxMiAwIFIgL01lZGlhQm94IFsgMCAwIDYxMiA3OTIgXSAvUGFyZW50IDEwIDAgUiAvUmVzb3VyY2VzIDw8Ci9Gb250IDEgMCBSIC9Qcm9jU2V0IFsgL1BERiAvVGV4dCAvSW1hZ2VCIC9JbWFnZUMgL0ltYWdlSSBdCj4+IC9Sb3RhdGUgMCAvVHJhbnMgPDwKCj4+IAogIC9UeXBlIC9QYWdlCj4+CmVuZG9iago4IDAgb2JqCjw8Ci9QYWdlTW9kZSAvVXNlTm9uZSAvUGFnZXMgMTAgMCBSIC9UeXBlIC9DYXRhbG9nCj4+CmVuZG9iago5IDAgb2JqCjw8Ci9BdXRob3IgKEdhbXlhIEFudXNoYSkgL0NyZWF0aW9uRGF0ZSAoRDoyMDI2MDczMDE0MTExOSswMCcwMCcpIC9DcmVhdG9yIChcKHVuc3BlY2lmaWVkXCkpIC9LZXl3b3JkcyAoKSAvTW9kRGF0ZSAoRDoyMDI2MDczMDE0MTExOSswMCcwMCcpIC9Qcm9kdWNlciAoUmVwb3J0TGFiIFBERiBMaWJyYXJ5IC0gXChvcGVuc291cmNlXCkpIAogIC9TdWJqZWN0IChcKHVuc3BlY2lmaWVkXCkpIC9UaXRsZSAoR2FteWEgQW51c2hhIC0gU0FQIFNlY3VyaXR5ICYgR1JDIENvbnN1bHRhbnQgLSBSZXN1bWUpIC9UcmFwcGVkIC9GYWxzZQo+PgplbmRvYmoKMTAgMCBvYmoKPDwKL0NvdW50IDIgL0tpZHMgWyA2IDAgUiA3IDAgUiBdIC9UeXBlIC9QYWdlcwo+PgplbmRvYmoKMTEgMCBvYmoKPDwKL0ZpbHRlciBbIC9BU0NJSTg1RGVjb2RlIC9GbGF0ZURlY29kZSBdIC9MZW5ndGggMjE2Ngo+PgpzdHJlYW0KR2IhI11oLEUmZiY6YGxIZlZdM2E2XHQsV09GJyRQIW1RdDo+UzxxJCRub0l1TiI0VF8sb04uSHM3azo2KjBcX2BfRnUkWzlNQXU0PThVYkBbMElgTXAkPz1VIU0lQm1rZmEuVExcViJhRFMkO0okVE9eR0lHPUBuLVtVPT4oXkBeOFwiWDtfNCpGbVVIYXFWLFdTdFEiLkpfbkdMbHVdQG0lOSZzWTlBUUBZQGQ3QCIuOSlubz1wK1ZeXElcajYpVjIkWVgoMmpcbUNHciZUcjxDW1U5ITQiU1FLZS0tVVU1LlVlWTQjMHMrayhzLSRMV0Y8Pl9Tblw2IkdXWEF0Y2EiISI+N1pJcW46WV9zWjZhIitXR2JxS0hpLVsmMHAvbWhNM3FKRHFgaW0/aTllbFluW3VYWipkO3RPXllGOlFONEVDVi84aTlgTnMxL0JkLTo9WChKYGhqcCFOMkwiInRNTFolQVw8b3FDNC0rOD5gTTAsYjB1KVktImdDVEYvXmVSVDpmXkhUdUdmQ1FLMjIhaFonVmEoXUlwclooN0M/TDJUKGBuQEBMJlA6WUVpKFw3Im46c2E9K11USUxSPiIhKmwkYkJZV1JZLmlnNjFMbl9BKGAuJXJYND8rbHQ6LiUpS0xsJzJ0Wy81ZkFdMFQrdSdPTks3JUFEUkI9QXE8U2VEY3NwaFI3WUM1WS9kQHNhQmM4YDxxJllhPDtiWi9ZL0E5VFI+UG05aUs1UShQK1ojLTpYKF9ULCojQEVwbChAYj5qbUZtWytCS2FxPmQtTmxGbWNuTEBwXGJtUD8jTyEqNU9tXWAsLWplRihXKHIsVjEtM1w3Q25fdDAwXSVPSmpQSC1LTlpOXS8iPUFMY1lvM2FzT15uaDZmXSo5ZkE/OHUzKjtGOXNCR0pLV2RhJk1bW0otVk1XWkE0PVdzSStpSEJBbWlRN0tQKUpGMjtkX0ovUCdDP0dmNnAtNysxUSE1MDRgb0VEUFhJQnVDQVdVLj5HS1VfQUtDYSk6QyIpbVZnWDs9dGhXbUZhWiMzdXRTPFIsVyM9PmBiZzgndShRamUwclFuOlFbJ08mUG89VGUuP2gnIjRxWWMjdWVvQD5NXjFmRUhNUSlQWC1sVz4pLHBpTTJGNj42ZmcyY2EsaVhbYFs/c04lQUJVdSgxXyhNb2xOImwsQVc5TyFfcCNMQ20pcFtRSTwkOT1XMVB0YCl0V1tZMVp0a0JMP0gtP1k4OUVRZUNVIWkpKmpbJEExaTxCQDYpXzRQOS0mVG02KjlIdVVsZkpRWldpLSFYaT4jVWhgRUUvPU8nUUFGL1A3Yy9zUGhqdDdLJC9APVNiQzQyJTsiJVgiNWYlJTRXa3JVcVdJLEoxbiNMQzVqJVteSCIva3JINzFFRyNBJ0BRIm0xPUFwP0lMJ2JhTEZZNHBgJShhZllTMCtrZ0wpLTo4WDNxQUs1TVpmbzssNmphYFBbIjFJLWZeamZqUylWbkJfTnEybXU5cFhCV1BJNFhXYFRXKT49YzZmbCFQOlhdImlUYl9OXU4xdENGITxMX1dTP2crU1dONGZNUD5XZEddcFtzM3BXM0pqPFk7SzhvUUBnK0x0aWZsIzRBX2FdRUxXQ3VBKEoiLSQoJ2NuLyIpQjJSJFpjT01AUUtpQE1hcDQxIUE6IXM4byZXMWBWMFlTWyUvUHFuLk8ubyFOJmdvMUErYSRpRTVIWF1mXi10MjtDTGxbRWpyUltMKnFqK1ktLFU8bFduNS9rczpyM2FgZ2tgVF9xLjZARSgsSkgmW102YGw9VyI6V2VuPldLc0pMZjdJREJLKD1AL1RsLyVVKG1xa15JSFBSVlJZOlRaYHVrO1MpWjAtKGttKUd0VCQ5TDVlPHAsY0QzaFchUktXPDVVcEduVGg4bUY/bitTT3BnVyFzMGBSdENha0pmSHI2TVpINjRMX2s5Ljo1JkleUS44aV5RMVNeYzAiW0oxcXA7ZVVVMEFcYSMqWlpGSXBjTj9Kc1ZwMldBRyhELWdXPVJCUWE+NSpkaC9kIiI9VVVqOW1iKDk4QktoTU4/Uklsb0tJTlNhOD1sM0gnNTJOPGdxT3QydG1UXyllcU8pKVdAOWxgJWwuRz5QOFMmO2dXP0wpZ1dLOzMxS1lwMGBiXlNzMyZkTXVdIlEyQk1MZGttIyZxJCVRVW5cV3EoISk1MmA8PkMmIiFRVlNcZSgpX1RGPzMtTSEoMExkN1BvZGxOYDhrP2Fwaz48N0hWdU5pbVEqUj0mKVVxYyokJlFhNSpWTTVMJ11jLE5uVDNRaj1tQ0YrOmtrY2NGbm9XaTNVYyppbkV0SjNfcSFYbiQ0I3FNZ0psPC0iXnBkWiVSTUd1aEpxOXJVUVZjQ3NAOjQ+PWFWMmlvQ0xcazA+MlxvI19nKyEkN0hcUXM0LzNyIVJxOixCJ0BoPS5eSCwlRmE1NyZgR14laTZjQEReY3MjJyVNNFAwdEw8LGNBW0lKPT9eXFFRZFdDMVI4VGdJYCtYYGFSbmg+X0ozKFUjOyY3X0lnYjhqVWplOSlDUGEtTjk+SGxiSyFcR0A6YTwuUCQ2OjVIJmRGZjY+XlVbNExlNCsnRCU+TzkwKmleaGY+REhAQGVRRzE5WlA3TiJGL0ZXR2ZgRjNvJUIqPnRcMlFAVD4/cllDRT4iajhNbDpBckduJVIjZFRxWjIrYkNMYyRaOT1NS1tcJideaGVGZ2ZFYmBSLmxBJUA8Y1VwNixpUiQ4YUZXZFNubDgsdVRXcyZnLGgmIjY4PSpyVWJIajZsPC1lY0VPSkFVXixyJmNiWFZTaTEuVTxoQ0dTTEVjZUpiNCU8MTFaalZAX1txVWoib1E1bFZUVWZfWmBwL2AoQH4+ZW5kc3RyZWFtCmVuZG9iagoxMiAwIG9iago8PAovRmlsdGVyIFsgL0FTQ0lJODVEZWNvZGUgL0ZsYXRlRGVjb2RlIF0gL0xlbmd0aCAyMTkwCj4+CnN0cmVhbQpHYiEjXjlsbyNaJkFANy5vUClNJTEwPlZAaS5yRS5ARm44ZUphQ0xGNW9SWmVQKHEyPjg0YC0vaHNNQFIoYl4nbkN0NVtUUG1uWCdcRE1EQ0ldakouNEZIdHVCOksnbzBBdTM+Iz0hYVgkTioyPiEvaGYrPmVLcShiLTApMSM1cDk4IVk6WFcqMDkrcG9vXkRLKzgmLi5hSiJDWDRdaXVWb0Q3PCduMFdDVFlCMGomTmtRWDFxdEljaWtfQ0RII042cnQsTm9aNUU+ND9zVjBHYyFjPmYyQEE/VEczQm4sN0Q3WyY5bCM8X24jJFciUjA9b1oobD5IVilOJzo7U2FpOzE9cCheVzJRbi4+KitFNCZQMEYyL2xpOlAiZCNrMC5jVVpyNCs6QFRhTm8xUT8wPUpmIVdLRUJLViwxO1NqOF9jTDl0VFFqWFBiUXE/YmN0MGt1aG44YExpalUoOCopO2xVcT42KSFdbmknVEpabSwoSEB0N2ZMNiNhQG11YCI4WzdDW3NTLls1I09Xa0VwSzEtbiY0PTt0TCMvWzBlJVRaS0RCPjAiYC1rSjFjVzciK1RLRFMhJmlUSDJgMSJWazAuKChKT0hFLnNjbENhMkooLzlNblpbXS06VSpGPnQmLyg0TWh1V1cwQEdKPWNBU2VAKTRwV0AibzBRZ2IoViUiZUFsckwiJj0xJ0A0b29vR1piUXFNR0hpN0ImJ3NdaSdLKDZvJWpMcEFnTmBLdFYyIydTL2ZXKj0jNSwscl87YVVLWlFgdEs8O1tHQjczXkBwXjNNRXRDOjtBQFJvM2YyV0BoRWsvI2JEZVwuJktRJVE3RjFRczcsQEVmSUNcWidmWWtHV1U9NDRiWUVBMXVabCgwIWddUiU7cCU5LydwQHBHY29ldT02T2lDVWo5Tig4NicvQV46PEpYU2xzOT5DckI/a18zKTsla2ZAM15SQmdhKGMnPmEsZUNBQTI6YW1wNXBQUi4tPEdyXz9BbTs1M0A5OS82NzUzLXMpV0RbWXBfcUBbYVlJLSg5PURlJU0rdD9XPWk+WGlmKF5Kajxic2Y/ZUUkbVUxTU1pbEUmLVovMCIqKjM8IzpyUlA5dHU7RCsmdU9tU0ZIdVFnTmZSTEwjbWBdInVzV2Q6cXJBPCFHZENGYiRqZWw9MSIuYjdqYSUxcERqXiNiaGFSZTFvXmJMRWMiN2BVO0VTVGk7QDI2Y001QmU8RTJmZkpNUD9XQWRjO1BfQ2ZuX11PJmY0RCwxKGJMQ09LVDBiUlo9MSZCPVtJVjlQSmxxQ28vWj5TT0Qia1ZoUmxub15MWGFgZlRXbCVtLjwyK1s4bW1RUihoNjZbKHMrSSNSPilWQEA+NXBxZlRgckVFOUYxSUZeSTFHZiVfI1BzKDg0MlNjUT5ROmshJTtvU3RITStpR2ltYF5YXWQvazw6YW1bST4zcigmNHQkbi9GZl42ZSlIVSI8RmZYZF1XNnJxKEBETDlvWzcjZDFWY0g4VExhSDdSLEQ4ZStmTCgnSFw1Y0NKNDljNTR0NWUuUyhgXD9lU01icU1EXyxLN0VeNkoyYzQ+R1BkPk0qUUVGcmoqZCJhcE5edD4xPFVqYEY9cjlBIjBibjZvLyI6WjFnTi9bRGNoLz1aNCIwWS8/UlIuPVVUX0Q6ZSUmPXEmTi5aSDYiKmlgXXF1ZjwrPXFnV1BuTCNhSVtpNENLNjhLNEBwVDZnSyEnUXJVUixzMGQzdCMtSC5GbXVedUxoKDoqKHE3TUQjbStvZHUyTk1kIy4jLUI7LSo+RE9fIWdXZ0BjI0lrL3NqTCJPPkNDbnE9L0FCWHJRVWVhWiInWC1fLS4tKUxqb01KSmFlRUBIamw6QWBOQ1VddVBHMGRYLyteLG9kLnFOSG4tVlFZL0Q8NztBOydNQGJOTmYwJlE+WHIkSiJGLVFlW0ZFOmw0Q29ZdGsmMiJbKyxcWnIlbVZzRk8vKm9GPzRMbi1YM2RROXJMRyNJLnFYbzVaczE0ZTFnPURKZyguYUgqQ0AqW2dZSC1aVUdJN1RocHImOSg0JFhbRzxHPCY/VCQ6ZUw5bVk0XlB0UEBjOTEncksyJjsoPU1IJ1AuWkhKTERKXiFXazQmQlchOVw8TTVdX21MWU1pYktkYnNvRUwnNVxkZyNOOmsoQStlVVBtMlwmcTF0ODxxOnJRTmJDK2lRMktDUU9dZl9EIzZlUz9MZjwsIUpOSE8sO2wtQSddZiEpKld0XF9hVis9bFFNajlmZC5PcCxZakstc3IsbVZQSEk0WV51PmVaU1hrZC0zXlBpZDQkR14vVUtFdTtLXCdSVlNvSSRRaGthPTNNK2s5UlVGb1JfUT1qKUEiRVU9XGk5akUsYC0qbChoTEN1QTtRYDZxa2tIT19dT2wwJj8zTTg9S1ZLdFVzQDgoU1xUbGlYbSpgXzhidTIlOjo2Q21URWVqaC1YWE9tJ2U5QCFKK2hoa2Ncb2tQJkgsRE41KF1INm83WGYpRlxHdUtMKDVjVjczUmIrUkRHYjFSRmxlWFdpZlo/UWlrKzBGK2RdJGpncGwzO3RzVTlPRydRQGJQZE9hRSdoN1ZyWSlLPzIzWFcyIyNpMWUkNzFVc0xfYktnZmY7QW4yWiUsRzo/UFVaZzdOZDdlZVhXbUxQSCtKRjJaTWwoLyw7JUg4MkYmbFtwKV5eOT9sLyJcSTItJTtVZnE6Z2JzIU0oZDBgLW4vbm1lUEwxR0ZCTTZYYnFrIlc+SkJLa24wO2FaXHFmZ0EtUVFJM2o7N3BXQ0pHQk1cZDMzRGo8JEUzYnNPR1cnX01sOWVkOWpQNzRwQWEkOzNrLClMYiE3Y2dxZSw0NWpnZHJPNyEvTzFqR3U3OUo9NiMzZVtnJC1pRzc3dDNBLnFBWWVAVmItfj5lbmRzdHJlYW0KZW5kb2JqCnhyZWYKMCAxMwowMDAwMDAwMDAwIDY1NTM1IGYgCjAwMDAwMDAwNjEgMDAwMDAgbiAKMDAwMDAwMDEyMiAwMDAwMCBuIAowMDAwMDAwMjI5IDAwMDAwIG4gCjAwMDAwMDAzNDEgMDAwMDAgbiAKMDAwMDAwMDQyNCAwMDAwMCBuIAowMDAwMDAwNTM5IDAwMDAwIG4gCjAwMDAwMDA3MzQgMDAwMDAgbiAKMDAwMDAwMDkyOSAwMDAwMCBuIAowMDAwMDAwOTk4IDAwMDAwIG4gCjAwMDAwMDEzMTcgMDAwMDAgbiAKMDAwMDAwMTM4MyAwMDAwMCBuIAowMDAwMDAzNjQxIDAwMDAwIG4gCnRyYWlsZXIKPDwKL0lEIApbPDc4Y2FmODYxNWNkNzE5MmIxMjljN2M4ODM1ODIyYWU2Pjw3OGNhZjg2MTVjZDcxOTJiMTI5YzdjODgzNTgyMmFlNj5dCiUgUmVwb3J0TGFiIGdlbmVyYXRlZCBQREYgZG9jdW1lbnQgLS0gZGlnZXN0IChvcGVuc291cmNlKQoKL0luZm8gOSAwIFIKL1Jvb3QgOCAwIFIKL1NpemUgMTMKPj4Kc3RhcnR4cmVmCjU5MjMKJSVFT0YK";
+  function downloadResume(){
+    const byteChars = atob(RESUME_PDF_BASE64);
+    const byteNumbers = new Array(byteChars.length);
+    for (let i = 0; i < byteChars.length; i++) {
+      byteNumbers[i] = byteChars.charCodeAt(i);
+    }
+    const byteArray = new Uint8Array(byteNumbers);
+    const blob = new Blob([byteArray], { type: "application/pdf" });
+    const url = URL.createObjectURL(blob);
+    const a = document.createElement("a");
+    a.href = url;
+    a.download = "Gamya_Anusha_Resume.pdf";
+    document.body.appendChild(a);
+    a.click();
+    document.body.removeChild(a);
+    setTimeout(() => URL.revokeObjectURL(url), 1000);
   }
-  const byteArray = new Uint8Array(byteNumbers);
-  const blob = new Blob([byteArray], { type: "application/pdf" });
-  const url = URL.createObjectURL(blob);
-  const a = document.createElement("a");
-  a.href = url;
-  a.download = "Gamya_Anusha_Resume.pdf";
-  document.body.appendChild(a);
-  a.click();
-  document.body.removeChild(a);
-  setTimeout(() => URL.revokeObjectURL(url), 1000);
-}
 </script>
 </body>
 </html>
